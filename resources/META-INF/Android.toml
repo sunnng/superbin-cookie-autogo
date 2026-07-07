@@ -1,8 +1,8 @@
 #APP包名
-appPackage="com.auto.go"
+appPackage="com.sunch.cookiekingdom.auto"
 
 #APP名称
-appName="AutoGo"
+appName="CookieAuto"
 
 #APP打开后是否自动运行脚本
 autoRun=false
